@@ -13,7 +13,7 @@ Basically, you'd have to either:
 1. From the code directory checkout, run:
     `php artisan migrate:fresh --seed`
     * This will create the database tables and populate them with the sample data included with the specifications
-1. Run either from Postman or from browser the following URLs:
+1. Run either from Postman or from browser the following URLs (based on my alias for the code URL, ditto-sample.test):
     * http://ditto-sample.test/api/dp-contracts/1?date=2012-03-01
     * http://ditto-sample.test/api/dp-contracts/2?date=2012-04-01
     * http://ditto-sample.test/api/dp-contracts/2?date=2012-12-27
@@ -26,7 +26,7 @@ Basically, you'd have to either:
 1. Change .env file in code checkout to point to DB set up in Homestead
 1. From the code directory checkout (assuming you have PHP installed on your local machine), run:
     `php artisan migrate:fresh --seed`
-1. Run either from Postman or from browser the following URLs:
+1. Run either from Postman or from browser the following URLs (based on my alias for the code URL):
     * http://ditto-sample.test/api/dp-contracts/1?date=2012-03-01
     * http://ditto-sample.test/api/dp-contracts/2?date=2012-04-01
     * http://ditto-sample.test/api/dp-contracts/2?date=2012-12-27
