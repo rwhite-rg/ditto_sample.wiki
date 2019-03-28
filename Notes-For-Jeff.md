@@ -55,7 +55,8 @@ Normally, I'd go into the details for each of the steps listed in the summary, b
 * set up RESTful endpoints a little better (doesn't feel right to use show in dp-contracts endpoint to get data this way, but I was in a rush!)
 * create indexes on the MySql tables to optimize data access to those tables
 * write front-end to access this API
-
+* write some functional tests (because there's nothing particularly worth unit testing in this bare-bones code)
+* create Postman collection for easier access and manual testing (maybe even set up functional tests through it, too)
 
 # Closing comments
 
