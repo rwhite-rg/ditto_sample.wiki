@@ -33,7 +33,7 @@ Basically, you'd have to either:
 
 # Details
 
-Normally, I'd go into the details for each of the steps listed in the summary, but I've decided to write about the things I learned during this sample as well as the changes that I'd make to further develop this solution.
+Normally, I'd go into the details for each of the steps listed in the summary, but I've decided to write about the things I learned during this sample as well as the changes that I'd make to further develop this solution.  Also, I went a little overboard, including starting to wire up all of the resources for CRUD operations in a RESTful interface.  I got most of the way through the ArtistController when I had the suspicion that I was falling outside of scope - sure enough!  I was going overboard! :)
 
 ## Things learned during this sample development
 
@@ -54,6 +54,7 @@ Normally, I'd go into the details for each of the steps listed in the summary, b
 * set up RESTful endpoints a little better (doesn't feel right to use show in dp-contracts endpoint to get data this way, but I was in a rush!)
 * create indexes on the MySql tables to optimize data access to those tables
 * write front-end to access this API
+
 
 # Closing comments
 
