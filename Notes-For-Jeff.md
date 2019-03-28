@@ -12,6 +12,7 @@ Basically, you'd have to either:
 1. SSH into Homestead box
 1. From the code directory checkout, run:
     `php artisan migrate:fresh --seed`
+    * This will create the database tables and populate them with the sample data included with the specifications
 1. Run either from Postman or from browser the following URLs:
     * http://ditto-sample.test/api/dp-contracts/1?date=2012-03-01
     * http://ditto-sample.test/api/dp-contracts/2?date=2012-04-01
